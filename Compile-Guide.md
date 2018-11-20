@@ -12,4 +12,6 @@ Please configure following things:
 
   - add `$(SolutionDir)\ImageConvert\lib;` to Library directories
 
+![configure VC++ Directories](https://github.com/linwe2012/ImageConvert/blob/master/images/configure_2_lib_include.jpg)
+
 If still not working, find `bmp.c`, and delete `#define ALLOW_IMAGE_SHOW` at approx. line 10.
