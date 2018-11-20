@@ -1,6 +1,15 @@
-Using Visual Studio 2017.
+#### TOC - Alternatives
+- [Compile with VS 2017](#Compile-with-VS2017)
+
+- [Build Yourself](https://github.com/linwe2012/ImageConvert/wiki/Compile-Guide#build-yourself)
+
+- [If everything fails](https://github.com/linwe2012/ImageConvert/wiki/Compile-Guide#if-everything-fails)
 
 If are not on Windows platform or not using VS2017, build the project on your own. See [here](https://github.com/linwe2012/ImageConvert/wiki/Compile-Guide#build-yourself)
+
+## Compile with VS2017
+
+![compiler](https://img.shields.io/badge/Compiler-Visual%20Studio%202017-blue.svg)
 
 Please configure following things:
 
