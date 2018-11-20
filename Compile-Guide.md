@@ -28,13 +28,13 @@ Add CMakeLists.txt to root directory. Your dir should look like this:
 
 \- [ROOT]
 
-  \- ImageConvert
+  &emsp;\- ImageConvert
 
-  \- ImageConvert.sln
+  &emsp;\- ImageConvert.sln
 
-  \- CMakeLists.txt
+  &emsp;\- CMakeLists.txt
 
-  \- ...
+  &emsp;\- ...
 
 under `[ROOT]` run command
 
