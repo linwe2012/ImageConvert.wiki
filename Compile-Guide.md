@@ -1,5 +1,7 @@
 Using Visual Studio 2017.
 
+If are not on Windows platform or not using VS2017, build the project on your own. See [here](https://github.com/linwe2012/ImageConvert/wiki/Compile-Guide#build-yourself)
+
 Please configure following things:
 
 - `Solution Platform` is set to `x86`.
