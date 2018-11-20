@@ -22,6 +22,28 @@ opengl32.lib;glfw3.lib;
 
 ![configure VC++ Directories](https://github.com/linwe2012/ImageConvert/blob/master/images/configure_2_lib_include.jpg)
 
+## Build Yourself
+
+Add CMakeLists.txt to root directory. Your dir should look like this:
+
+\- [ROOT]
+
+  \- ImageConvert
+
+  \- ImageConvert.sln
+
+  \- CMakeLists.txt
+
+  \- ...
+
+under `[ROOT]` run command
+
+```bash
+mkdir build
+cd build
+cmake ..
+```
+
 ## If Everything Fails
 
 If it is still not working, find `bmp.c`, and add `#define SUPRESS_OPENGL` before including `glim.h` at approx. line 10. So image display & functions regarding OpenGL will not be compiled. But it is still able to write output ti a file.
