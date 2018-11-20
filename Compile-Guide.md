@@ -24,7 +24,7 @@ opengl32.lib;glfw3.lib;
 
 ## Build Yourself
 
-Add CMakeLists.txt to root directory. Your dir should look like this:
+Add [CMakeLists.txt](https://github.com/linwe2012/ImageConvert/blob/master/ImageConvert/CMakeLists.txt) to root directory. Your dir should look like this:
 
 \- [ROOT]
 
