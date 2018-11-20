@@ -4,7 +4,15 @@ Please configure following things:
 
 - `Solution Platform` is set to `x86`.
 
-- In `solution properties` -> `linker` -> `input`, `opengl32.lib;glfw3.lib;` is added to Additional Dependencies.
+![confgure x86](https://github.com/linwe2012/ImageConvert/blob/master/images/configure_0_x86.jpg)
+
+- In `solution properties` -> `linker` -> `input`, Add this one to Additional Dependencies.
+
+```c
+opengl32.lib;glfw3.lib;
+```
+
+![confgure libs](https://github.com/linwe2012/ImageConvert/blob/master/images/configure_1_linker.jpg)
 
 - In `solution properties` -> `configuration properties` -> `VC++ Directories`
 
@@ -14,4 +22,4 @@ Please configure following things:
 
 ![configure VC++ Directories](https://github.com/linwe2012/ImageConvert/blob/master/images/configure_2_lib_include.jpg)
 
-If still not working, find `bmp.c`, and delete `#define ALLOW_IMAGE_SHOW` at approx. line 10.
+If it still not working, find `bmp.c`, and delete `#define ALLOW_IMAGE_SHOW` at approx. line 10. So image showing will not be compiled. But it is still able to write output.
