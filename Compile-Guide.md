@@ -13,7 +13,7 @@ If are not on Windows platform or not using VS2017, build the project on your ow
 
 Please configure following things:
 
-- `Solution Platform` is set to `x86`.
+- `Solution Platform` is set to `x86`. Note that `x86-64` tends to make codes buggy.
 
 ![confgure x86](https://github.com/linwe2012/ImageConvert/blob/master/images/configure_0_x86.jpg)
 
@@ -34,6 +34,8 @@ opengl32.lib;glfw3.lib;
 ![configure VC++ Directories](https://github.com/linwe2012/ImageConvert/blob/master/images/configure_2_lib_include.jpg)
 
 ## Build Yourself
+
+First you need your very own `glfw3.lib`, the lib included in `/lib` is compiled with Visual Studio 2017 and is x86. See [GLFW download page](http://www.glfw.org/download.html). Follow the doc's instructons and compile it, and replace original `glfw3.lib`.
 
 Add [CMakeLists.txt](https://github.com/linwe2012/ImageConvert/blob/master/ImageConvert/CMakeLists.txt) to root directory. Your dir should look like this:
 
