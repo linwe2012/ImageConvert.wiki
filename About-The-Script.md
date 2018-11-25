@@ -1,8 +1,8 @@
-The Script intepreter is still under development.
-- [Why choose '.js'](#Why-choose-`.js`)
+The Script interpreter is still under development.
+- [Why choose `.js`](#Why-choose-.js)
 
-It allows following syntax:
-
+## syntax:
+Like JS
 ```javascript
 imread(filePath) //returns a image
 imread(filePath, image)
@@ -22,7 +22,7 @@ Arr = [1, 2, 3] //define an array
 
 We need syntax highlighting, so we have to make it like existing language.
 
-First we narrow it down to weak type language. Second, the we hope vs code won't check for undeclared functions, otherwise we will get lots of angry wavy lines. Third, It must be a commonly used, so most Editor can recognize. Fourth, we want it look pretty in the editor. So that leads us to `javascript`.
+First, we narrow it down to weak type language. Second, we hope vs code won't check for undeclared functions, otherwise, we will get lots of angry wavy lines. Third, It must be a commonly used, so most Editor can recognize. Fourth, we want it to look pretty in the editor. So that leads us to `javascript`.
 
 Syntax Highlighting Under `javascript`
 
