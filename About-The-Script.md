@@ -1,6 +1,9 @@
 The Script interpreter is still under development.
 - [Why choose `.js`](#Why-choose-.js)
 
+- Learned a lot from [Implementing a language with LLVM](http://llvm.org/docs/tutorial/LangImpl01.html) Chap1 & Chap2, which teaches how to build an AST.
+
+
 ## syntax:
 Like JS
 ```javascript
