@@ -25,7 +25,7 @@ reads in image according to `ImageName`, returns the image object
 | param     | type     | description                            | note |
 | --------- | -------- | -------------------------------------- | ---- |
 | ImageName | `string` | the path of the image desired to write | -    |
-| ImageName | `Image`  | the image object                       | -    |
+| Image     | `Image`  | the image object                       | -    |
 | `RETURN`  | -        | no returns                             | -    |
 
 **Sample Usage**
@@ -34,4 +34,27 @@ im = imread("moon.png")
 imwrite("moon_copy.png")
 ```
 
-### imfilter
+### fspecial
+
+```javascript
+function fspecial(Filter, ...) {}
+```
+reads in image according to `ImageName`, returns the image object
+
+| param     | type     | description                            | note                |
+| --------- | -------- | -------------------------------------- | ------------------- |
+| Filter    | `string` | string that name sepcifies the filter  | See Filters Names   |
+| `RETURN`  | `pod`    | plain old pointer                      | -                   |
+
+| Filter Name   | Params  Required                                             | Description         |
+| ------------- | ------------------------------------------------------------ | ------------------- |
+| `"laplacian"` | -                                                            | laplacian operator, |
+| `"gaussian"`  | [`array`] - specifies the size of the filter 
+                  <br/> [`double`] - specifies sigma                           | -                   |
+| `"average"`   | [`array`] - specifies the size of the filter                 | -                   |
+
+**Sample Usage**
+```javascript
+im = imread("moon.png")
+imwrite("moon_copy.png")
+```
