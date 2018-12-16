@@ -62,8 +62,8 @@ gau = fspecial("gaussian", [15, 15], 3.0)
 
 ## imfilter
 ```javascript
-imfilter(Image, Filter, Filter_Size)
-imfilter(Config)
+function imfilter(Image, Filter, Filter_Size)
+function imfilter(Config)
 ```
 | param       | type     | description                            |Default      | note                |
 | ----------- | -------- | -------------------------------------- | ----------- | ------------------- |
