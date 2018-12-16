@@ -1,6 +1,6 @@
 # Basic Image Apis
 
-### imread
+## imread
 ```javascript
 function imread(ImageName) {}
 ```
@@ -16,7 +16,7 @@ reads in image according to `ImageName`, returns the image object
 im = imread("moon.png")
 ```
 
-### imwrite
+## imwrite
 ```javascript
 function imread(ImageName, Image) {}
 ```
@@ -34,7 +34,7 @@ im = imread("moon.png")
 imwrite("moon_copy.png")
 ```
 
-### fspecial
+## fspecial
 
 ```javascript
 function fspecial(Filter, ...) {}
@@ -60,7 +60,7 @@ avg = fspecial("average", filter_size)
 gau = fspecial("gaussian", [15, 15], 3.0)
 ```
 
-### imfilter
+## imfilter
 ```javascript
 imfilter(Image, Filter, Filter_Size)
 imfilter(Config)
@@ -94,3 +94,19 @@ Another Usage
   - It can be an object specifies left, right, top, and bottom position from the origin
 
 ![explain_bounds](https://github.com/linwe2012/ImageConvert/blob/master/images/explain_bounds.png)
+
+**Sample Usage**
+```javascript
+filter_size = [3, 3]
+im = imread("gorilla.jpg")
+
+average = imfilter(im, fspecial("average", filter_size), filter_size)
+config = {
+    filter_size : [15, 15],
+    filter_factor: 1.3, //every elem of filter will multiply the factor
+    filter : fspecial("gaussian", [15, 15], 3.0),
+    src : im,
+    bounds : [[0, 0], [.5, .5]]
+}
+imwrite("gorilla_gaus_quater.png", imfilter(config))
+```
